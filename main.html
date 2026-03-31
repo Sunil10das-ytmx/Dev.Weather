@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Weather App</title>
+  <link rel="stylesheet" href="Main.css"/>
+  <link href="./output.css" rel="stylesheet">
+</head>
+<body class="bg-[#B4D6F3] font-['Rubik', sans-serif] m-0  w-screen h-screen box-border overflow-x-hidden overflow-y-hidden ">
+  <main>
+    <!-- Logo -->
+    <div id="logo-container" class=" w-[180px]">
+      <img src="source/WeatherLogo.png" class="logo object-cover w-[180px] h-[180px] pb-20 ml-15" alt="Weather Logo"/>
+    </div>
+
+    <!-- NAV Section -->
+    <nav class="flex flex-row w-[280px] h-[67px] bg-[#332464] items-center justify-center p-4 gap-12 rounded-b-2xl absolute top-0 left-150 shadow-md shadow-violet-400">
+      <span id="Current_Location" class="flex flex-row items-center"><img src="source/Location.png" alt="Location Image"/></span>
+      <span id="World_Location" class="flex flex-row items-center"><img src="source/Search.png" alt="World img" /></span>
+    </nav>
+
+    <!-- SEARCH SECTION -->
+    <section class="search-section flex flex-row  justify-center items-center gap-3 ">
+      <input type="text" 
+      class="glass-search city-input mb-32 w-md shadow-md shadow-violet-400 rounded-3xl h-10 bg-[#fff] text-center text-slate-500 text-2xl focus:outline-none focus:ring-2 focus:ring-violet-400 transition" placeholder="Search for a place..."/>
+      <button class="search-button mb-32 w-9 h-9 object-cover cursor-pointer"><img src="source/searchLogo.png" alt="Search"/></button>
+    </section>
+
+    <!-- Message Section -->
+    <!-- Message Section -->
+<div class="flex justify-center ">
+  <section id="message" class="message text-2xl font-bold text-violet-400 text-center">
+    You have the option to search by city, state, or country names.
+  </section>
+</div>
+
+    <!-- Weather Section -->
+  <section class="weather-display flex justify-center items-center w-[220vh] h-[55vh] mt-15 fixed left-[49px] bottom-[30px] ">
+    <div class="weather-info glass-Con m-3 flex w-[76%] h-[96%] bg-[#E0EEFA]  rounded-2xl shadow-lg">
+      <div class="Weather-Detail ">
+        <div class=" flex w-3xs mt-1  mx-4 h-full items-center"><img id="weather-icon" alt="Weather Icon"
+            class="w-full h-36 object-cover ite" />
+          </div>
+
+        <!-- weather box and text container-->
+        <div class=" flex flex-row h-[51%] w-[57%] fixed left-[510px] bottom-[40px]">
+
+          <!-- Boxes -->
+          <div class=" B1 bg-[#332464] text-[#fff] w-[17vw] h-[46vh]  flex flex-row mt-4 ml-6 rounded-2xl gap-3 shadow-md shadow-violet-400">
+            <div class="flex flex-col justify-center  items-center p-3">
+              <span class="city-name text-5xl font-bold "></span>
+              <span class="city-temp text-4xl font-bold "></span> 
+              <span><img class="day_icon " src="" /></span>
+            </div>
+          </div>
+
+          <div class=" gap-10 flex flex-row">
+            <div class="flex flex-col w-[15vw]">
+              <div class=" B2 bg-[#332464] text-[#fff] w-[15vw] h-[22vh]  flex flex-row mt-4 ml-6 rounded-2xl gap-3 shadow-md shadow-violet-400">
+                <img class="thermo_icon w-[80px] h-[80px] mt-8" src="source/3Dthermo.png" />
+                <div class=" mt-2 flex flex-col items-center justify-center mb-5">
+                  <span class="pressure text-2xl font-semibold"></span>
+                  <span class="city-pressure text-2xl font-bold"></span>
+                </div>
+              </div>
+              <div class=" B3 bg-[#332464] text-[#fff] w-[15vw] h-[22vh]  flex flex-row mt-4 ml-6 rounded-2xl gap-3 shadow-md shadow-violet-400">
+                <img class="droplet_icon w-[80px] h-[80px] mt-8" src="source/3DDroplet.png" />
+                <div class=" mt-2 flex flex-col items-center justify-center mb-5">
+                  <span class="humidity text-2xl font-semibold"></span>
+                  <span class="city-humidity text-2xl font-bold"></span>
+                </div>
+              </div>
+            </div>
+
+            <div class="flex flex-col w-[15vw]">
+              <div class=" B4 bg-[#332464] text-[#fff] w-[15vw] h-[22vh]  flex flex-row mt-4 ml-6 rounded-2xl gap-3 shadow-md shadow-violet-400">
+                <img class="wind_icon  w-[80px] h-[80px] mt-8" src="source/3DWind.png" />
+                <div class="mt-2 flex flex-col items-center justify-center mb-5">
+                  <span class="wind text-2xl font-semibold"></span>
+                  <span class="wind-speed text-2xl font-bold"></span>
+                </div>
+              </div>
+              <div class=" B5 bg-[#332464] text-[#fff] w-[15vw] h-[22vh]  flex flex-row mt-4 ml-6 rounded-2xl gap-3 shadow-md shadow-violet-400">
+                <img class="feelslike_icon  w-[80px] h-[80px] mt-8" src="source/3DFeelsLike.png" />
+                <div class="mt-2 flex flex-col items-center justify-center mb-5">
+                  <span class="feelslike text-2xl font-semibold"></span>
+                  <span class="feelslike_temp text-2xl font-bold"></span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script src="Main.js"></script>
+</body>
+
+</html>
